@@ -51,8 +51,7 @@
 
 <div align="center">
 
-[![To-Do Application](https://github-readme-stats.vercel.app/api/pin/?username=Morium-A-M&repo=todo-application&theme=tokyonight&hide_border=true)](https://github.com/Morium-A-M/todo-application)
-
+[![To-Do Application](https://github-readme-stats.vercel.app/api/pin/?username=Morium-A-M&repo=todo-app&theme=tokyonight&hide_border=true)](https://github.com/Morium-A-M/todo-app)
 </div>
 
 *More projects coming soon!*
