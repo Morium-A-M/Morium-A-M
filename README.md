@@ -37,24 +37,41 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Morium-A-M&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Morium-A-M&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<br/><br/>
-
 <img width="65%" src="https://streak-stats.demolab.com?user=Morium-A-M&theme=tokyonight&hide_border=true&border_radius=12" />
 
 </div>
 
 ## 🚀 Featured Projects
 
-<div align="center">
+### 1. To-Do Application
 
-[![To-Do Application](https://github-readme-stats.vercel.app/api/pin/?username=Morium-A-M&repo=todo-app&theme=tokyonight&hide_border=true)](https://github.com/Morium-A-M/todo-app)
-</div>
+A responsive task management web application built using **HTML, CSS and JavaScript**.
 
-*More projects coming soon!*
+**✨ Features:**
+
+- 📥 Fetch and display tasks from a public API.
+- ➕ Add new tasks using a form.
+- ⚠️ Validate input and reject empty tasks with a visible message.
+- ✅ Mark tasks as completed with a different visual appearance.
+- 🗑️ Delete tasks from the list.
+- 📊 Display completed and total task counts.
+- ⏳ Show a loading message while fetching tasks.
+- ❌ Handle API errors with a readable error message.
+- 📭 Display an empty state when there are no tasks.
+- 📱 Responsive design that works on mobile screens.
+
+**🛠️ Technologies Used:** HTML · CSS · JavaScript · Fetch API · ES Modules
+
+**📂 Project Structure:**
+- `index.html` – Main webpage.
+- `css/style.css` – Styling and responsive design.
+- `js/api.js` – Handles API requests.
+- `js/ui.js` – Handles DOM rendering and updates.
+- `js/main.js` – Connects the API and UI modules.
+
+🔗 [View To-Do Application Repository](https://github.com/Morium-A-M/todo-app)
+
+*More exciting projects coming soon!*
 
 ## 🌐 Connect With Me
 
